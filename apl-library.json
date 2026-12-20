@@ -1,0 +1,20 @@
+{
+  "name": "colcon_cargo_ros2",
+  "package": "colcon-cargo-ros2",
+  "version": "1.0.0",
+  "title": "مكتبة colcon_cargo_ros2 للغة APL",
+  "description": "مكتبة colcon_cargo_ros2 للغة APL. كلمات عربية للغة APL تلف حزمة colcon_cargo_ros2.",
+  "entry": "colcon_cargo_ros2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "colcon-cargo-ros2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "colcon_cargo_ros2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-colcon_cargo_ros2"
+}
