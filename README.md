@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة colcon_cargo_ros2 للغة APL
 
 مكتبة colcon_cargo_ros2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colcon_cargo_ros2`.
